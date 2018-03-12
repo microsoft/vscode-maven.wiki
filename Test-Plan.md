@@ -94,6 +94,27 @@
 1. Verify: 
     1. Commands can be successfully executed in above tasks.
 
+# Pom.xml file watcher
+The tree view of maven projects should update when any pom.xml is created/modified/deleted in the current workspace.
+
+## Create a pom.xml
+1. Open an empty folder in VS Code.
+1. Create a project with a valid pom.xml file. E.g. using `Generate from Maven Archetype` command.
+1. After the pom.xml file is successfully created, verify:
+    1. A corresponding project item is automatically added into the sidebar.
+
+## Modify a pom.xml
+1. Open an existing maven project in VS Code.
+1. Find the corresponding pom.xml file, and change the value of `artifactId`.
+1. Verify:
+    1. The corresponding project item in the sidebar is updated with new value of artifact Id.
+
+## Delete a pom.xml
+1. Open an existing maven project in VS Code.
+1. Find the corresponding pom.xml file and delete it.
+1. Verify:
+    1. The corresponding project item is removed from the sidebar.
+
 # For Telemetry 
 After above tests, verify corresponding entries in Application Insight portal (vscode maven telemetry test).
 * For each command executed, verify:
