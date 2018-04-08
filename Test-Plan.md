@@ -115,6 +115,43 @@ The tree view of maven projects should update when any pom.xml is created/modifi
 1. Verify:
     1. The corresponding project item is removed from the sidebar.
 
+# Maven Executable Options and Enviroment Variables
+## Maven Options
+1. Open user settings, set a value for `maven.executable.options`, e.g. "-o".
+1. Right click on a project to trigger a maven command.
+1. Verify:
+    1. The command executed in the terminal should have the options appended.
+
+## Enviroment Variables
+### Special Handling for JAVA_HOME
+1. Install Red Hat's Java Language Support extension.
+1. Specify `java.home` in user settings for that extension:
+    ```
+    "java.home": "<some value>"      // Red Hat Java Language Support Setting
+    ```
+1. Add following entry in user settings:
+    ```
+    "maven.terminal.useJavaHome": true      // Use the Red Hat Java Language Support Setting for JAVA_HOME
+    ```
+1. Trigger a maven command, in the newly created terminal, verify:
+    1. value of env `JAVA_HOME` should be the value you just set in `java.home`
+
+### General Environment Variables
+1. Specify a environment variable `MAVEN_OPTS` in settings, e.g.
+    ```
+        {
+            "maven.terminal.customEnv": [
+                {
+                    "environmentVariable": "MAVEN_OPTS",               // variable name
+                    "value": "-Xms1024m -Xmx4096m"                     // value
+                }
+            ]
+        }
+    ```
+1. Trigger a maven command, in the newly created terminal, verify:
+    1. value of env `MAVEN_OPTS` should be the value you just set in settings.
+
+
 # For Telemetry 
 After above tests, verify corresponding entries in Application Insight portal (vscode maven telemetry test).
 * For each command executed, verify:
