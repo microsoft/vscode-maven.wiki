@@ -32,20 +32,16 @@
 ### Execute custom goals
 1. Right-click on project item
 1. Click `Custom goals ... `
-1. Select `New ...`, and input a valid string of goals, e.g. `clean package -DskipTests`, press `Enter`.
+1. Input a valid string of goals, e.g. `clean package -DskipTests`, press `Enter`.
 1. Verify: 
     1. It execute the corresponding maven command.
 
-1. Right-click on project item again.
-1. Verify: 
-    1. The string(`clean package -DskipTests`) you input is listed as an entry in the dropdown list.
-    1. By selecting it(`clean package -DskipTests`) , the same command can be executed again.
-
-1. Right-click on project item again.
-1. Select `Edit ...`
+### Maven Command History
+1. Open command palatte
+1. Select "Maven: Command History"
 1. Verify:
-    1. It should open a txt file contains a list of command history.
-    1. By removing any line of command, and save the file, the corresponding command entry is removed from dropdown list of `Custom goals ...`.
+    1. It lists recently executed maven commands, with information of goals and pom file path.
+    1. Select one of them, it should execute the corresponding command.
 
 # Maven Archetypes
 ### Generate project from maven archetypes
