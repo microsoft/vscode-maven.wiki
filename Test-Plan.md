@@ -147,12 +147,11 @@ The tree view of maven projects should update when any pom.xml is created/modifi
 1. Trigger a maven command, in the newly created terminal, verify:
     1. value of env `MAVEN_OPTS` should be the value you just set in settings.
 
-# Guide to FAQ page if maven not available 
+# Guide to FAQs page if maven not available 
 1. Make sure `mvn` is not in PATH, or you have set wrong `maven.executable.path` in VS Code.
 1. Open VS Code, after extension is activated, verify:
-    1. It shows a message box for the issue, with a button `Show details`.
-    1. Click `Show details`, it pops up a error message box with detailed error. The box has a button `Guidance`.
-    1. Click `Guidance`, it opens `FAQ.md` in the editor.
+    1. It shows a message box for the issue and detailed error message, with a button `Show FAQs`.
+    1. Click `Show FAQs`, it previews `FAQs.md` in the editor.
 
 # For Telemetry 
 After above tests, verify corresponding entries in Application Insight portal (vscode maven telemetry test).
