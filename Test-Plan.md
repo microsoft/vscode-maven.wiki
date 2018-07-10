@@ -150,8 +150,9 @@ The tree view of maven projects should update when any pom.xml is created/modifi
 # Guide to FAQs page if maven not available 
 1. Make sure `mvn` is not in PATH, or you have set wrong `maven.executable.path` in VS Code.
 1. Open VS Code, after extension is activated, verify:
-    1. It shows a message box for the issue and detailed error message, with a button `Show FAQs`.
+    1. It shows a message box for the issue and detailed error message, with 2 buttons `Show settings`, `Show FAQs`.
     1. Click `Show FAQs`, it previews `FAQs.md` in the editor.
+    1. Click `Open Settings`, it open settings in the editor.
 
 # For Telemetry 
 After above tests, verify corresponding entries in Application Insight portal (vscode maven telemetry test).
